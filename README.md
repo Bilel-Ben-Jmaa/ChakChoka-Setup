@@ -1,4 +1,4 @@
-<img src="site/images/logo.png" width="96" alt="ChakChoka">
+<img src="site/images/icone.png" width="96" alt="ChakChoka">
 
 # ChakChoka
 
